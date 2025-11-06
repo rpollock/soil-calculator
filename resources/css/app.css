@@ -1,0 +1,127 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+/* Custom styles inspired by your screenshot */
+body {
+    background: #f6f7fb;
+    padding: 24px;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+.card-calc {
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(19,24,34,0.06);
+    border: none;
+    overflow: hidden;
+}
+.card-body {
+    padding: 28px;
+}
+.muted {
+    color: #7b8190;
+}
+.input-pill {
+    border-radius: 10px;
+    background: #f3f5f8;
+    border: none;
+    padding: 12px 14px;
+}
+.unit-badge {
+    background: #eef1f6;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.85rem;
+    color:#6b7280;
+}
+.btn-primary-custom {
+    background:#0b1020 !important;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 18px;
+}
+.result-card {
+    background: #fbfdff;
+    border-radius: 12px;
+    padding: 18px;
+}
+.small-muted {
+    font-size: .85rem;
+    color:#94a3b8;
+}
+.label-icon {
+    width:50px;
+    height:50px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50px;
+    background:#f0f3f7; margin-right:8px; color:#374151;
+}
+i.bi.bi-calculator {
+    font-size: 30px !important;
+}
+i.bi.bi-calculator.me-2 {
+    font-size: 17px !important;
+}
+.field-row {
+    display:flex;
+    gap:12px;
+    align-items:center;
+}
+.form-control:focus {
+    box-shadow: none;
+    border-color: #d1d5db;
+}
+.shadow-soft {
+    box-shadow: 0 6px 18px rgba(11,16,32,0.06);
+}
+.results-grid {
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:12px;
+}
+input.form-control.input-pill, span.input-group-text.unit-badge, select.form-select.input-pill {
+    background: #f2f4f7;
+    border: none;
+}
+.form-label i {
+    font-size: 15px;
+    color: #030212;
+}
+
+.select-arrow {
+    position: relative;
+}
+
+.select-arrow select {
+    appearance: none;
+    -moz-appearance: none;
+    -webkit-appearance: none;
+    background: #fff;
+}
+
+.select-arrow::after {
+    content: "\f282"; /* chevron-down icon */
+    font-family: "bootstrap-icons";
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    font-size: 1rem;
+    color: #555;
+}
+
+
+@media (max-width: 767px) {
+    .results-grid {
+        grid-template-columns: 1fr;
+    }
+}
